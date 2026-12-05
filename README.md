@@ -13,11 +13,13 @@ npm run dev
 
 Abra o endereço exibido pelo Vite no terminal.
 
-No navegador, use o menu para ir às seções e abra o agendamento pelo botão **Agendar** e por um card de serviço. O modal desta etapa demonstra a abertura e a seleção de serviço.
+No navegador, a base mostra a marca e os títulos das seções. Cada integrante desenvolve o conteúdo e as funcionalidades da sua área.
 
 ## Onde editar
 
-A página é montada em [`HomePage.jsx`](src/features/home/HomePage.jsx). Cada seção tem seu componente em `src/features/`. Cabeçalho e rodapé ficam em `src/layouts/`, e o tema preto e dourado fica em [`index.css`](src/index.css).
+A página é montada em [`HomePage.jsx`](src/features/home/HomePage.jsx). Cada seção tem seu componente em `src/features/`. Os arquivos do cabeçalho e do rodapé ficam em `src/layouts/`.
+
+O tema fica em [`index.css`](src/index.css). Para reaproveitar a paleta e a tipografia, use classes como `bg-imperial-surface`, `text-imperial-gold`, `text-imperial-muted` e `font-display`.
 
 ## Divisão do trabalho
 
@@ -25,7 +27,7 @@ A página é montada em [`HomePage.jsx`](src/features/home/HomePage.jsx). Cada s
 
 - Configurar Tailwind e Lucide. Centralizar a paleta preta e dourada, Montserrat para títulos e Inter para textos.
 - Montar a Home com um arquivo por seção e conteúdo provisório. Definir as âncoras `#inicio`, `#sobre`, `#servicos`, `#localizacao` e `#contato`.
-- Preparar os encaixes do cabeçalho e do rodapé e o ponto de entrada do modal de agendamento.
+- Deixar os arquivos iniciais de cabeçalho, rodapé e agendamento no lugar. Incluir a marca no cabeçalho e na aba do navegador.
 
 ### Nathan · Institucional (`feature/institucional`)
 
@@ -61,6 +63,6 @@ A página é montada em [`HomePage.jsx`](src/features/home/HomePage.jsx). Cada s
 ## Integração
 
 - Depois que a `feature/base` entrar na `master`, cada integrante cria sua branch a partir da `master` atualizada.
-- O Hero e o catálogo abrem o mesmo modal. Pedro Berçam e Pedro Henrique combinam os identificadores dos serviços para que o formulário receba a seleção feita no catálogo.
+- O Hero e o catálogo vão abrir o mesmo modal. Pedro Berçam e Pedro Henrique combinam os identificadores dos serviços para que o formulário receba a seleção feita no catálogo.
 - Robson confirma com a empresa o número do WhatsApp e o expediente para uso no contato, no rodapé e no agendamento.
 - Avisem o grupo antes de editar arquivos compartilhados como `App.jsx` e `index.css`. Antes de abrir o PR para a `master`, rodem `npm run lint` e `npm run build` e confiram a seção em celular e desktop.
