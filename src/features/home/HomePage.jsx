@@ -9,8 +9,8 @@ export default function HomePage() {
   return (
     <main className="page-container space-y-8 py-8">
       <Hero />
-      <AboutSection />
       <ServicesSection />
+      <AboutSection />
       <LocationSection />
       <ContactSection />
       <BookingDialog />
